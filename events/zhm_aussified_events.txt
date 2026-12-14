@@ -1,0 +1,15 @@
+add_namespace = zhm_aussified_prop
+
+country_event = {
+	id = zhm_aussified_prop.1
+	title = zhm_aussified_prop.1.t
+	desc = zhm_aussified_prop.1.d
+
+	picture = GFX_report_event_journalists_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = zhm_aussified_prop.1.a
+	}
+}

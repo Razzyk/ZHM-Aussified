@@ -1,0 +1,9 @@
+ENG_propaganda_poster_slot_available = {
+	custom_trigger_tooltip = {
+		tooltip = ENG_propaganda_poster_slot_available_tt
+		OR = {
+			check_variable = { ENG_poster_left_icon_frame = ENG_propaganda_empty_slot_index }
+			check_variable = { ENG_poster_center_icon_frame = ENG_propaganda_empty_slot_index }
+		}
+	}
+}

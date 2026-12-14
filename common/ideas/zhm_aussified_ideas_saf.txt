@@ -1,0 +1,152 @@
+ideas = {
+	country = {
+		SAF_cheap_labor_4 = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.10
+				conscription_factor = -0.05
+			}
+		}
+
+		SAF_civilian_complex_expansion = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_foreign_capital
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_industrial_complex_factor = 0.10
+			}
+		}
+
+		SAF_military_complex_expansion = {
+			name = "Military Complex Expansion"
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				production_factory_max_efficiency_factor = 0.03
+				production_speed_arms_factory_factor = 0.10
+			}
+		}
+
+		SAF_operation_husky = {
+			allowed = {
+				original_tag = SAF
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			picture = generic_armor
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+			}
+		}
+
+		SAF_operation_overlord = {
+			allowed = {
+				original_tag = SAF
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			picture = generic_armor
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.05
+			}
+		}
+
+		saf_expand_inf_production = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+				artillery = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+				anti_air = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+				anti_tank = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
+
+		saf_expand_tank_production = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+				mechanized = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+				motorized = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
+
+		CZE_fortification_focus = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = FRA_fortification_focus
+			modifier = {
+				production_speed_bunker_factor = 0.20
+				conscription = 0.003
+			}
+		}
+	}
+}

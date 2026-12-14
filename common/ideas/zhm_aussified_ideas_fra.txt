@@ -1,0 +1,409 @@
+ideas = {
+	country = {
+		FPM_disjointed_government1 = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			available = {
+				has_focus_tree = french_focus
+			}
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = {
+				political_power_cost = 0.8
+				stability_factor = -0.10
+				surrender_limit = -0.35
+			}
+		}
+
+		FPM_disjointed_government = {
+			name = "Improving Government"
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			available = {
+				has_focus_tree = french_focus
+			}
+			removal_cost = -1
+			picture = generic_disjointed_gov
+			modifier = {
+				political_power_cost = 0.4
+				stability_factor = -0.05
+				surrender_limit = -0.20
+			}
+		}
+
+		FRA_rearmament_policy = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			picture = HUN_secret_rearmament
+			modifier = {
+				production_speed_arms_factory_factor = 0.10
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+
+		FRA_further_the_reforms = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			picture = prc_low_popular_support3
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		FRA_increase_military_spendings = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+		FRA_up_with_jean_darc2 = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = SWI_spirit_of_helvetia_aggressive_war
+			modifier = {
+				army_attack_factor = 0.03
+				army_core_defence_factor = 0.05
+				political_power_gain = 0.05
+				war_support_factor = 0.05
+			}
+		}
+
+		FRA_secret_army = {
+			picture = EST_democratic_opposition
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			modifier = {
+				resistance_damage_to_garrison_on_our_occupied_states = 0.08
+			}
+		}
+
+		FRA_united_resistance_movements = {
+			picture = EST_democratic_opposition
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			modifier = {
+				resistance_damage_to_garrison_on_our_occupied_states = 0.12
+				equipment_capture_factor = 0.05
+			}
+		}
+
+		FRA_celebrate_motherhood = {
+			picture = ITA_battaglie_per_la_nascite
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.30
+				political_power_factor = 0.05
+			}
+		}
+
+		FRA_class_collaboration = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = fascism
+			}
+			removal_cost = -1
+			picture = SOV_scientist_defect
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				global_building_slots_factor = 0.10
+			}
+		}
+
+		FRA_bir_hakeim_legacy = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ast_volunteer_defence_corps
+			modifier = {
+				ai_desired_divisions_factor = 0.25
+				legitimacy_gain_factor = 0.10
+				army_morale_factor = 0.05
+				acclimatization_hot_climate_gain_factor = 0.35
+			}
+		}
+
+		FRA_cef = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_mountain_warfare
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+				breakthrough_bonus_against = 0.05
+			}
+		}
+
+		FRA_eco_post_cap_idea = {
+			allowed = {
+				original_tag = FRA
+				always = yes
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			picture = SOV_third_five_year_plan_military
+			modifier = {
+				industrial_capacity_factory = 3.0
+				production_lack_of_resource_penalty_factor = -1
+				factory_energy_consumption = -2
+				communism_drift = -0.3
+			}
+		}
+
+		FRA_economic_devastation = {
+			picture = generic_economic_crisis
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				industry_free_repair_factor = -0.50
+				industrial_capacity_factory = -0.25
+				consumer_goods_factor = -0.25
+			}
+		}
+
+		FRA_epuration_sauvage = {
+			picture = generic_purge
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				communism_drift = 0.01
+				stability_weekly_factor = -0.01
+			}
+		}
+
+		FRA_expand_intelligence_idea = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_spy_intel
+			modifier = {
+				operative_slot = 1
+				operation_cost = -0.10
+			}
+		}
+
+		FRA_legitimacy_idea = {
+			allowed = {
+				original_tag = FRA
+				always = yes
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			picture = ARG_envoy_to_london
+			modifier = {
+				military_factory_donations = 2
+				exiled_government_weekly_manpower = 100
+				legitimacy_gain_factor = 0.05
+				legitimacy_daily = 0.25
+			}
+		}
+
+		FRA_liberation_army = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = FRA_la_deluge
+			modifier = {
+				equipment_capture = 0.10
+				planning_speed = 0.05
+				recon_factor = 0.10
+				acclimatization_hot_climate_gain_factor = 0.35
+				army_morale_factor = 0.05
+				army_org_factor = 0.03
+			}
+		}
+
+		FRA_maquis2 = {
+			picture = MEX_politicised_army
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			modifier = {
+				resistance_growth_on_our_occupied_states = 0.10
+				resistance_damage_to_garrison_on_our_occupied_states = 0.15
+				resistance_target_on_our_occupied_states = 0.05
+			}
+		}
+
+		FRA_maquis3 = {
+			picture = MEX_politicised_army
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			modifier = {
+				resistance_growth_on_our_occupied_states = 0.15
+				resistance_damage_to_garrison_on_our_occupied_states = 0.20
+				resistance_target_on_our_occupied_states = 0.10
+			}
+		}
+
+		FRA_resistance_not_unified = {
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = FRA_political_violence
+			modifier = {
+				resistance_target_on_our_occupied_states = -0.15
+				resistance_damage_to_garrison_on_our_occupied_states = -0.50
+				compliance_growth_on_our_occupied_states = 0.10
+			}
+		}
+
+		FRA_royalists_resistance = {
+			picture = CHL_french_aristocracy
+			allowed = {
+				original_tag = FRA
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			removal_cost = -1
+			modifier = {
+				compliance_growth_on_our_occupied_states = -0.08
+				resistance_damage_to_garrison_on_our_occupied_states = 0.05
+			}
+		}
+
+		Fra_kieffer_idea = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				special_forces_cap = 0.05
+			}
+			picture = eng_special_air_service
+			removal_cost = -1
+		}
+
+		VIC_africa_army = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = tur_tuz_golu_training_facility
+			modifier = {
+				planning_speed = 0.05
+				recon_factor = 0.10
+				army_morale_factor = 0.05
+				acclimatization_hot_climate_gain_factor = 0.35
+			}
+		}
+	}
+}
